@@ -1,0 +1,9 @@
+# Ignore environment variables for CPT's Camunda client
+camunda:
+  client:
+    applyEnvironmentVariableOverrides: false
+  process:
+    test:
+      coverage:
+        enabled: true
+        report-path: target/coverage-report
